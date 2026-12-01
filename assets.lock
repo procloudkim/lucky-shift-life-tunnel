@@ -1,0 +1,46 @@
+{
+  "lockVersion": 1,
+  "generatedAt": "2026-11-13T16:02:26.664Z",
+  "assets": [
+    {
+      "id": "WOODLAND-TREE",
+      "path": "assets/env/woodland.glb",
+      "sha256": "027313e2d17fe5d6b55c0819328e639aff0ed5096739e8c5af72e4e172bab999"
+    },
+    {
+      "id": "MARSH-HUT",
+      "path": "assets/env/marsh_hut.glb",
+      "sha256": "2120deef064dc1c770b4efafe6c57ced849d7e41511fdfc2a2aa7a22cf93fbdf"
+    },
+    {
+      "id": "UPPER-PLATFORM",
+      "path": "assets/prop/deck.glb",
+      "sha256": "a13583adb525e1388843853175766cb1c9d3b431c657f07eda35f5cc991130ff"
+    },
+    {
+      "id": "LOWER-SLOPE",
+      "path": "assets/prop/slope.glb",
+      "sha256": "4b50db02a5957dd960425a60fa46f7c4c9ea1075ebb35cba9a7f485605fdcace"
+    },
+    {
+      "id": "LOWER-MUD",
+      "path": "assets/prop/mud.glb",
+      "sha256": "dea6c7a95dec07f1ee24309fa42b9204ab3eff034ce8e977351030f8cf5edf5f"
+    },
+    {
+      "id": "TIMBER-OBSTACLE",
+      "path": "assets/prop/fence.glb",
+      "sha256": "bb07acbcb3dfee71d6d35d6f4b325f734c4e8d17cd09505a97da1aa67ccbd814"
+    },
+    {
+      "id": "PHILIPP",
+      "path": "assets/char/philipp.glb",
+      "sha256": "1c4d347b38abf1d2459728d9976707aee056516694d4ae22b1dd17868e583669"
+    },
+    {
+      "id": "PROCEDURAL-SKY",
+      "path": "assets/env/sky.gdshader",
+      "sha256": "e350fd0108691f3e45ecbbabeb09f849c1b62c1e1fc93524804d92aa3e85a7ba"
+    }
+  ]
+}

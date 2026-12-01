@@ -1,0 +1,54 @@
+--- a/platform/web/audio_driver_web.cpp
++++ b/platform/web/audio_driver_web.cpp
+@@ -260,8 +260,8 @@
+ 			data_ptrw,
+ 			frames_total,
+ 			loop_mode.utf8().get_data(),
+-			p_sample->loop_begin,
+-			p_sample->loop_end);
++			int(double(p_sample->loop_begin) * mix_rate / MAX(1, p_sample->sample_rate)),
++			int(double(p_sample->loop_end) * mix_rate / MAX(1, p_sample->sample_rate)));
+ }
+ 
+ void AudioDriverWeb::unregister_sample(const Ref<AudioSample> &p_sample) {
+--- a/platform/web/js/libs/library_godot_audio.js
++++ b/platform/web/js/libs/library_godot_audio.js
+@@ -768,6 +768,15 @@
+ 	 * @returns {void}
+ 	 */
+ 	_addEndedListener() {
++		const sample = this.getSample();
++		if (sample.loopMode === 'forward') {
++			// Browser-native looping never waits for a main-thread ended callback.
++			this._source.loop = true;
++			this._source.loopStart = sample.loopBegin / sample.sampleRate;
++			this._source.loopEnd = sample.loopEnd / sample.sampleRate;
++			this._syncPlaybackRate();
++			return;
++		}
+ 		if (this._onended != null) {
+ 			this._source.removeEventListener('ended', this._onended);
+ 		}
+--- a/platform/web/js/libs/audio.position.worklet.js
++++ b/platform/web/js/libs/audio.position.worklet.js
+@@ -44,6 +44,7 @@
+ 	constructor(...args) {
+ 		super(...args);
+ 		this.position = 0;
++		this.reportFrames = 0;
+ 	}
+ 
+ 	process(inputs, _outputs, parameters) {
+@@ -55,7 +56,11 @@
+ 			const input = inputs[0];
+ 			if (input.length > 0) {
+ 				this.position += input[0].length;
+-				this.port.postMessage({ type: 'position', data: this.position });
++				this.reportFrames += input[0].length;
++				if (this.reportFrames >= sampleRate / 40) {
++					this.port.postMessage({ type: 'position', data: this.position });
++					this.reportFrames = 0;
++				}
+ 			}
+ 		}
+ 

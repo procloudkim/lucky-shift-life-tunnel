@@ -1,0 +1,11 @@
+/.godot/
+/.import/
+*.import
+/build/
+/assets/env/
+/assets/char/
+/assets/prop/
+/docs/ideation/conversations/
+/docs/ideation/creative-memory.json
+
+/.scratch/

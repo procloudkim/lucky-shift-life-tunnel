@@ -1,0 +1,121 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/run_ui.gd" id="ui"]
+[ext_resource type="FontFile" path="res://assets/fonts/NotoSansKR.ttf" id="korean_font"]
+[ext_resource type="Script" path="res://scripts/ui/lobby_overlay.gd" id="lobby"]
+[ext_resource type="Script" path="res://scripts/ui/tunnel_hud.gd" id="hud"]
+[ext_resource type="Script" path="res://scripts/ui/result_overlay.gd" id="result"]
+[ext_resource type="Script" path="res://scripts/ui/fate_overlay.gd" id="fate"]
+[ext_resource type="Script" path="res://scripts/audio/sfx_gen.gd" id="audio"]
+
+
+
+
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
+content_margin_left = 24.0
+content_margin_top = 18.0
+content_margin_right = 24.0
+content_margin_bottom = 18.0
+bg_color = Color(0.025, 0.065, 0.09, 0.92)
+border_width_top = 2
+border_color = Color(0.2, 0.76, 0.72, 0.7)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+
+[sub_resource type="StyleBoxFlat" id="Button"]
+content_margin_left = 24.0
+content_margin_top = 12.0
+content_margin_right = 24.0
+content_margin_bottom = 12.0
+bg_color = Color(0.08, 0.29, 0.32, 1)
+border_width_bottom = 2
+border_color = Color(0.12, 0.76, 0.76, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+content_margin_left = 24.0
+content_margin_top = 12.0
+content_margin_right = 24.0
+content_margin_bottom = 12.0
+bg_color = Color(0.12, 0.43, 0.46, 1)
+border_width_bottom = 2
+border_color = Color(0.4, 1, 0.94, 1)
+
+[sub_resource type="StyleBoxFlat" id="Focus"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.94, 0.8, 0.45, 1)
+
+[sub_resource type="StyleBoxFlat" id="BarBackground"]
+bg_color = Color(0.15, 0.24, 0.27, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[sub_resource type="StyleBoxFlat" id="BarFill"]
+bg_color = Color(0.85, 1, 0.97, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[sub_resource type="FontVariation" id="KoreanFont"]
+base_font = ExtResource("korean_font")
+variation_opentype = {2003265652: 400.0}
+
+[sub_resource type="Theme" id="Theme"]
+default_font = SubResource("KoreanFont")
+default_font_size = 18
+Label/colors/font_color = Color(0.91, 0.97, 0.94, 1)
+Button/colors/font_color = Color(0.94, 1, 0.97, 1)
+Button/font_sizes/font_size = 21
+Button/styles/normal = SubResource("Button")
+Button/styles/hover = SubResource("Hover")
+Button/styles/pressed = SubResource("Hover")
+Button/styles/focus = SubResource("Focus")
+PanelContainer/styles/panel = SubResource("Panel")
+ProgressBar/styles/background = SubResource("BarBackground")
+ProgressBar/styles/fill = SubResource("BarFill")
+VBoxContainer/constants/separation = 12
+HBoxContainer/constants/separation = 20
+
+[node name="RunUI" type="CanvasLayer"]
+layer = 10
+script = ExtResource("ui")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = SubResource("Theme")
+
+[node name="Lobby" type="MarginContainer" parent="Root"]
+layout_mode = 1
+script = ExtResource("lobby")
+
+[node name="HUD" type="Control" parent="Root"]
+layout_mode = 1
+script = ExtResource("hud")
+
+[node name="Result" type="CenterContainer" parent="Root"]
+layout_mode = 1
+script = ExtResource("result")
+
+[node name="Fate" type="Control" parent="Root"]
+layout_mode = 1
+script = ExtResource("fate")
+
+[node name="Audio" type="Node" parent="."]
+script = ExtResource("audio")

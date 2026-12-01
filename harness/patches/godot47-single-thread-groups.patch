@@ -1,0 +1,11 @@
+--- a/core/object/worker_thread_pool.cpp
++++ b/core/object/worker_thread_pool.cpp
+@@ -759,2 +759,8 @@
++#else
++	// Single-thread tasks finish synchronously, but their group still needs reclaiming.
++	Group **groupp = groups.getptr(p_group);
++	ERR_FAIL_NULL_MSG(groupp, "Invalid Group ID.");
++	group_allocator.free(*groupp);
++	groups.erase(p_group);
+ #endif
+ }

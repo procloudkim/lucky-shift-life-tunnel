@@ -1,0 +1,623 @@
+{
+  "manifestVersion": 1,
+  "assets": [
+    {
+      "id": "WOODLAND-TREE",
+      "path": "assets/env/woodland.glb",
+      "sha256": "027313e2d17fe5d6b55c0819328e639aff0ed5096739e8c5af72e4e172bab999",
+      "origin": "https://emaceart.itch.io/nature-essentials-stylized-woodland-environment",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/NatureForgePROStylizedWoodland_Godot_2026-11-02.zip (SHA-256 c6f6df7ab74e8057aabcda64030cbab580d9914cb03a122f21f25870aa1e7c39)",
+        "AssetVault/extracted/woodland/NatureForgePROWoodland/Meshes/EA01_Env_Tree_02a.glb",
+        "AssetVault/extracted/woodland/NatureForgePROWoodland/Materials/EA_Woodland_Atlas.tres",
+        "AssetVault/extracted/woodland/NatureForgePROWoodland/Textures/EA_Woodland_Colorsheet.png",
+        "Godot 배포본의 원본 메시와 UV를 사용하고 제작자 재질의 아틀라스를 GLB에 내장했습니다.",
+        "Vault restore: extracted/g005-vector-shift/v1/env/woodland.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "MARSH-HUT",
+      "path": "assets/env/marsh_hut.glb",
+      "sha256": "2120deef064dc1c770b4efafe6c57ced849d7e41511fdfc2a2aa7a22cf93fbdf",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/swamp-builder-godot.zip (SHA-256 3cb455c9d5f18c7c8aa261c4ecafa34dd047735833998ceff962621d0112a4f6)",
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_Shed_01c.glb",
+        "AssetVault/extracted/swamparch/SwampArch/Materials/x1_EA_SwampArch.tres",
+        "AssetVault/extracted/swamparch/SwampArch/Textures/SwampArch.png",
+        "Godot 배포본의 원본 메시와 UV를 사용하고 제작자 재질의 아틀라스를 GLB에 내장했습니다.",
+        "Vault restore: extracted/g005-vector-shift/v1/env/marsh_hut.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "UPPER-PLATFORM",
+      "path": "assets/prop/deck.glb",
+      "sha256": "a13583adb525e1388843853175766cb1c9d3b431c657f07eda35f5cc991130ff",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/swamp-builder-godot.zip (SHA-256 3cb455c9d5f18c7c8aa261c4ecafa34dd047735833998ceff962621d0112a4f6)",
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_Wood_Floor_01a.glb",
+        "AssetVault/extracted/swamparch/SwampArch/Materials/x1_EA_SwampArch.tres",
+        "AssetVault/extracted/swamparch/SwampArch/Textures/SwampArch.png",
+        "Godot 배포본의 원본 메시와 UV를 사용하고 제작자 재질의 아틀라스를 GLB에 내장했습니다.",
+        "Vault restore: extracted/g005-vector-shift/v1/prop/deck.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "LOWER-SLOPE",
+      "path": "assets/prop/slope.glb",
+      "sha256": "4b50db02a5957dd960425a60fa46f7c4c9ea1075ebb35cba9a7f485605fdcace",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/swamp-builder-godot.zip (SHA-256 3cb455c9d5f18c7c8aa261c4ecafa34dd047735833998ceff962621d0112a4f6)",
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_Wood_Floor_01e.glb",
+        "AssetVault/extracted/swamparch/SwampArch/Materials/x1_EA_SwampArch.tres",
+        "AssetVault/extracted/swamparch/SwampArch/Textures/SwampArch.png",
+        "Godot 배포본의 원본 메시와 UV를 사용하고 제작자 재질의 아틀라스를 GLB에 내장했습니다.",
+        "변환 후 Godot +X 진행 방향으로 40도 하강하도록 기울였어요.",
+        "Vault restore: extracted/g005-vector-shift/v1/prop/slope.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "LOWER-MUD",
+      "path": "assets/prop/mud.glb",
+      "sha256": "dea6c7a95dec07f1ee24309fa42b9204ab3eff034ce8e977351030f8cf5edf5f",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/swamp-builder-godot.zip (SHA-256 3cb455c9d5f18c7c8aa261c4ecafa34dd047735833998ceff962621d0112a4f6)",
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Env_Mud_FlatGround_2d.glb",
+        "AssetVault/extracted/swamparch/SwampArch/Materials/x1_EA_SwampArch_Ground.tres",
+        "AssetVault/extracted/swamparch/SwampArch/Textures/Swamp.png",
+        "Godot 배포본의 원본 메시와 UV를 사용하고 제작자 재질의 아틀라스를 GLB에 내장했습니다.",
+        "Vault restore: extracted/g005-vector-shift/v1/prop/mud.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "TIMBER-OBSTACLE",
+      "path": "assets/prop/fence.glb",
+      "sha256": "bb07acbcb3dfee71d6d35d6f4b325f734c4e8d17cd09505a97da1aa67ccbd814",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/swamp-builder-godot.zip (SHA-256 3cb455c9d5f18c7c8aa261c4ecafa34dd047735833998ceff962621d0112a4f6)",
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_Wood_Fence_01e.glb",
+        "AssetVault/extracted/swamparch/SwampArch/Materials/x1_EA_SwampArch.tres",
+        "AssetVault/extracted/swamparch/SwampArch/Textures/SwampArch.png",
+        "Godot 배포본의 원본 메시와 UV를 사용하고 제작자 재질의 아틀라스를 GLB에 내장했습니다.",
+        "Vault restore: extracted/g005-vector-shift/v1/prop/fence.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "PHILIPP",
+      "path": "assets/char/philipp.glb",
+      "sha256": "1c4d347b38abf1d2459728d9976707aee056516694d4ae22b1dd17868e583669",
+      "origin": "https://emaceart.itch.io/philipp-stylized-modular-low-poly-character",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/PHILIPPS_Fbx_Textures.zip (SHA-256 cc7f8552d6906f5895a5b6329b2e0f8d2f0f39c8088f36af1d3d68427d5056f7)",
+        "AssetVault/raw/PHILIPPStylizedmodularlowpolycharacter-2026-30-5--22-37-27.unitypackage (SHA-256 1ebfa2b0a9f72a86e7bf63b86fbd7d700749b330f03f11effb3b5c7d23fb937f)",
+        "AssetVault/extracted/philipp/Meshes/Tourist_male.fbx",
+        "AssetVault/extracted/philipp-prefab/Assets/EmaceArt/Character#1 PHILIPP/Tourists/Prefabs/EA_C_Tourist_run_01.prefab",
+        "AssetVault/extracted/philipp-prefab/Assets/EmaceArt/Character#1 PHILIPP/Tourists/Materials/EA_Character_Male_Tourist_Palette2.mat",
+        "AssetVault/extracted/philipp/Textures/EA_Character_Male_Tourist_Palette2.png",
+        "AssetVault/extracted/philipp-prefab/Assets/EmaceArt/Character#1 PHILIPP/Tourists/Materials/EA_Items_Male_Tourist_Palette.mat",
+        "AssetVault/extracted/philipp/Textures/EA_Items_Male_Tourist_Palette.png",
+        "Blender 5.2에서 달리기 프리팹의 활성 메시 12개와 원본 골격을 선택하고 지정된 두 아틀라스를 GLB에 내장했습니다. 애니메이션 클립은 포함하지 않았어요.",
+        "Vault restore: extracted/g005-vector-shift/v1/char/philipp.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "PROCEDURAL-SKY",
+      "path": "assets/env/sky.gdshader",
+      "sha256": "e350fd0108691f3e45ecbbabeb09f849c1b62c1e1fc93524804d92aa3e85a7ba",
+      "origin": "https://emaceart.itch.io/stylized-procedural-sky-godot-skybox-shader",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-14",
+      "derivation": [
+        "AssetVault/raw/StylizedProceduralSky_Godot_2026-09-19.zip (SHA-256 3cf7b3fb0e5df717273339067a36dc338a8cab443b1b7e2a06c3ab0761516fa9)",
+        "AssetVault/extracted/sky/StylizedProceduralSky/Shaders/EA_Skybox.gdshader",
+        "원본 셰이더를 파일명만 바꿔 복사했습니다.",
+        "Vault restore: extracted/g005-vector-shift/v1/env/sky.gdshader"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "TUNNEL-PILLAR",
+      "path": "assets/prop/pillar.glb",
+      "sha256": "91a92a85d2d1e6394676996d0a0196e507562b94c1c28750d8af28f915234a60",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_Prop_Pin_3x5_02a.glb",
+        "Original mesh and UVs; runtime material uses the existing fence_SwampArch.png atlas."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "TUNNEL-ARCH",
+      "path": "assets/prop/arch.glb",
+      "sha256": "89674318fd2961c0e32782b6f403d78a696d9d79ea7a1ebb0cab313bec0a865e",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_Canopy_Entrance_01b.glb",
+        "Original mesh and UVs; runtime material uses the existing fence_SwampArch.png atlas."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "TUNNEL-RAIL",
+      "path": "assets/prop/rail.glb",
+      "sha256": "abbb7ab7120f0e3e5848f09ac9e9bf379cead103ff139be6ceece34bc3ca9a93",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Bld_MetalFence_01a.glb",
+        "Original mesh and UVs; runtime material uses the existing fence_SwampArch.png atlas."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "TUNNEL-LAMP",
+      "path": "assets/prop/lamp.glb",
+      "sha256": "55d0db10489d544a6b413293be5756ca964a6c129135fb8c64063da7d9fe189b",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_lampStreet_end_01a.glb",
+        "Original mesh and UVs; runtime material uses the existing fence_SwampArch.png atlas."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "TUNNEL-SHARD",
+      "path": "assets/prop/shard.glb",
+      "sha256": "4408e1e10d3dbf8ce953ff76dd720088d348439ce357fab568a80c80a22c4239",
+      "origin": "https://emaceart.itch.io/swamp-builder",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "AssetVault/extracted/swamparch/SwampArch/Meshes/EA_Plank_01a.glb",
+        "Original mesh and UVs; runtime material uses the existing fence_SwampArch.png atlas."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "ABYSS-ROCK",
+      "path": "assets/env/abyss_rock.glb",
+      "sha256": "bfc7f31c801d6063bf4219af7e19706c2e5d56f9175f71f5151b576cb06a1560",
+      "origin": "https://emaceart.itch.io/nature-essentials-stylized-woodland-environment",
+      "author": "EmacEArt (Maciej)",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "AssetVault/extracted/woodland/NatureForgePROWoodland/Meshes/EA01_Env_Rock_01a.glb",
+        "Original mesh and UVs; runtime material uses woodland_EA_Woodland_Colorsheet.png."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-BLADE",
+      "path": "assets/prop/blade.glb",
+      "sha256": "8444c6d0c84cf8c4c885d09a6f8d0f7d30fa113ac01fad764ac802c6c3a18faf",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-STAFF",
+      "path": "assets/prop/staff.glb",
+      "sha256": "9930269a5460925d87c5ac1e9f8c445f6bf5af4d070b0f8203565f5191df0340",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-BOW",
+      "path": "assets/prop/bow.glb",
+      "sha256": "80b26dd247a35b8ad3822656fbcdf224c99bc125ddf44117e610fbb0ddaa97a2",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-LAUNCHER",
+      "path": "assets/prop/launcher.glb",
+      "sha256": "85ffc6239e0c517e290a1b8e52fd89d8eac2584404956c42ea22d76446ebc3ce",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-RIFT",
+      "path": "assets/prop/rift.glb",
+      "sha256": "90d2504942bb3f031b0006aa811aac8cef0ef330982c627bdcf79682c4f8ca66",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-ELIXIR",
+      "path": "assets/prop/elixir.glb",
+      "sha256": "d24ce12f845c79c0a2c5d7b0ce8d38da8930f35c1e995e1c295584678862a46f",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-CHALICE",
+      "path": "assets/prop/chalice.glb",
+      "sha256": "f035e052308556b5753dc6c3c44342fddf35b0982c65a2ff9bcfee5bc2e6afd3",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-HEART",
+      "path": "assets/prop/heart.glb",
+      "sha256": "6194e8c9fc1b38f9a15f9a877cd441f8908ce503e651e1de8c50aea5568f92f4",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "AUTHORED-ANCHOR",
+      "path": "assets/prop/anchor.glb",
+      "sha256": "50aa727d1be14b5759458f377f3af5a9f55e0f791f4b87aeef3dba7590ad0cbd",
+      "origin": "local:scripts/visual/prop_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument from authored multipart ArrayMesh geometry",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "harness/build_visual_assets.gd",
+        "scripts/visual/prop_meshes.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "PHILIPP-HANDS",
+      "path": "assets/char/hands.glb",
+      "sha256": "552d7562e341c78a77d9266978b1add702c8a2357c7de7ae807a3ce98c07967c",
+      "origin": "https://emaceart.itch.io/philipp-stylized-modular-low-poly-character",
+      "author": "EmacEArt (Maciej); forearm crop, grip pose and gauntlets by LUCKY SHIFT project",
+      "license": "EmacEArt Asset License",
+      "commercialUse": "approved",
+      "generator": "Godot Mesh/GLTFDocument derivative",
+      "createdAt": "2026-11-15",
+      "derivation": [
+        "assets/char/philipp.glb",
+        "tourist_tezt mesh and original character atlas",
+        "harness/build_visual_assets.gd: mesh forearm selection, gripping fingers and authored gauntlets"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ARMOR-KNIGHT",
+      "path": "assets/prop/armor_knight.glb",
+      "sha256": "39fc98e1b2ab10a781cd63aa29f5a038df52c89ef065359a56ca32b12d7a5993",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ARMOR-MAGE",
+      "path": "assets/prop/armor_mage.glb",
+      "sha256": "ba48a27a5d4012ad6b5f1daa8f8c12d90f1c4876b0ab422ec10ffc91fc816a68",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ARMOR-HUNTER",
+      "path": "assets/prop/armor_hunter.glb",
+      "sha256": "ffd144c4f16b30bb7dafe68872e13d259f7551ac9e2a7da9413f6ba24112aa74",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ARMOR-BOMBER",
+      "path": "assets/prop/armor_bomber.glb",
+      "sha256": "31583cebcd096db5d45a67ee0cdb2db1a21d6d0b9f258612a75c8ea95e854a05",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ARMOR-WANDERER",
+      "path": "assets/prop/armor_wanderer.glb",
+      "sha256": "ed1f3fae224ba31fade8c9cda641d67d6bfe77899ceb0f8a0d2d9e1fdab4f084",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ENEMY-SWARM",
+      "path": "assets/char/enemy_swarm.glb",
+      "sha256": "660e730344cd1bf00133f1be2f1919bc820e3cfef6c4b5373c578382291aa665",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project; EmacEArt licensed rock/rail components",
+      "license": "All Rights Reserved; EmacEArt Asset License for embedded rock and rail geometry",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd",
+        "assets/env/abyss_rock.glb",
+        "assets/prop/rail.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ENEMY-ARMORED",
+      "path": "assets/char/enemy_armored.glb",
+      "sha256": "75428201d735368e6b31f077226068d3452f95da67c79310bb751652f6905189",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project; EmacEArt licensed rock/rail components",
+      "license": "All Rights Reserved; EmacEArt Asset License for embedded rock and rail geometry",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd",
+        "assets/env/abyss_rock.glb",
+        "assets/prop/rail.glb"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "APPEARANCE-ENEMY-OCCLUDER",
+      "path": "assets/char/enemy_occluder.glb",
+      "sha256": "57ac700eb99389d5a97ea9d19a9711146bfd07eb8be4495edd15b312842af7b0",
+      "origin": "local:scripts/visual/actor_meshes.gd",
+      "author": "LUCKY SHIFT project",
+      "license": "All Rights Reserved",
+      "commercialUse": "approved",
+      "generator": "Godot GLTFDocument; Codex-assisted multipart mesh composition",
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "scripts/visual/actor_meshes.gd",
+        "harness/build_actor_assets.gd"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "NOTO-SANS-KR",
+      "path": "assets/fonts/NotoSansKR.ttf",
+      "sha256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+      "origin": "https://github.com/google/fonts/tree/b38c5c93af322c45f633e17ac440ec1e6c94d489/ofl/notosanskr",
+      "author": "Adobe, Noto Fonts contributors",
+      "license": "SIL Open Font License 1.1 (assets/fonts/OFL.txt)",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-16",
+      "derivation": [
+        "Unmodified NotoSansKR[wght].ttf from the pinned Google Fonts source; bundled Korean UI glyphs for Web."
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "CE02-SHIELD",
+      "path": "assets/prop/ce02/ART-d28b2af017ca4749/Weapons/gLTF/Shield_2_A.glb",
+      "sha256": "d32ed5ab559c43268e5d6901725811187f974edc2a567d3ecb4b77cc10af1867",
+      "origin": "https://rg-poly.itch.io/medieval-weapons-small-low-poly-pack",
+      "author": "RG Poly",
+      "license": "CC0-1.0",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-18",
+      "derivation": [
+        "AST-c30bf8cf00d7",
+        "ART-d28b2af017ca4749",
+        "USE-a722b1467e544493"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "CE02-SPARK",
+      "path": "assets/prop/ce02/ART-0d85c325588b4441/SC 1/Textures/Spark.png",
+      "sha256": "4e997e279cce221f1c2aa5c855e2c99725d3cd246758d91084151c3e16ad27a6",
+      "origin": "https://rg-poly.itch.io/sci-fi-arena-blue-base",
+      "author": "RG Poly",
+      "license": "CC0-1.0",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-18",
+      "derivation": [
+        "AST-5bc2322ffb75",
+        "ART-0d85c325588b4441",
+        "USE-ebe261da220b4856"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "CE02-CORE",
+      "path": "assets/prop/ce02/ART-e5b2a061a4614fa9/DUNGEON EXPORT/gLTF/Other/Crystal_1.glb",
+      "sha256": "05a0975a7b63edbc4833c706b08b25b04b18f00969bf81294c4879377fe50d1b",
+      "origin": "https://rg-poly.itch.io/cute-dungeon-megapack",
+      "author": "RG Poly",
+      "license": "CC0-1.0",
+      "commercialUse": "approved",
+      "generator": null,
+      "createdAt": "2026-11-18",
+      "derivation": [
+        "AST-ac9d7e6ed61d",
+        "ART-e5b2a061a4614fa9",
+        "USE-9d6ea8032eb243b8"
+      ],
+      "status": "approved"
+    }
+  ]
+}
